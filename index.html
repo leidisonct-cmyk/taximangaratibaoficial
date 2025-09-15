@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Táxi Mangaratiba Oficial</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f8ff; /* Azul claro */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            background-image: url('https://www.transparenttextures.com/patterns/fabric-of-squares.png');
+            background-repeat: repeat;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+            border: 5px solid #007bff; /* Borda azul */
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header {
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            color: #007bff; /* Azul */
+            font-size: 2.5em;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 0 #fff; /* Borda branca */
+            font-family: 'Montserrat', sans-serif; /* Fonte mais moderna e chamativa */
+        }
+
+        .header p {
+            color: #555;
+            font-size: 1.1em;
+            font-style: italic;
+        }
+
+        .logo-container {
+            margin-bottom: 20px;
+        }
+
+        .logo-container img {
+            max-width: 200px;
+            height: auto;
+            border-radius: 50%;
+            border: 3px solid #007bff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .whatsapp-button {
+            display: inline-block;
+            background-color: #25D366; /* Verde do WhatsApp */
+            color: #fff;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .whatsapp-button:before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 300%;
+            height: 300%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: all 0.75s ease-out;
+            border-radius: 50%;
+            transform: scale(0);
+        }
+
+        .whatsapp-button:hover:before {
+            transform: scale(1);
+        }
+
+        .whatsapp-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .whatsapp-button i {
+            margin-right: 10px;
+            font-size: 1.5em;
+        }
+
+        /* Estilo para ícones do Font Awesome e fonte Montserrat */
+        @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+        .footer {
+            margin-top: 30px;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo-container">
+                <a href="https://ibb.co/bgj96919">
+                    <img src="https://i.ibb.co/1fYW0WZW/Screenshot-2025-09-15-17-16-39-894-com-whatsapp-edit.jpg" alt="Logo Táxi Mangaratiba Oficial" border="0">
+                </a>
+            </div>
+            <h1>Táxi Mangaratiba Oficial</h1>
+            <p>Seu transporte rápido e seguro na região!</p>
+        </div>
+
+        <p>
+            Clique no botão abaixo para chamar um táxi via WhatsApp.
+            Nossa equipe estará pronta para te atender!
+        </p>
+
+        <a href="https://api.whatsapp.com/send?phone=5521997886760&text=Ol%C3%A1%2C%20preciso%20de%20um%20t%C3%A1xi%20em%20Mangaratiba.%20Poderia%20me%20ajudar%3F" class="whatsapp-button" target="_blank">
+            <i class="fab fa-whatsapp"></i> Chamar Táxi
+        </a>
+
+        <div class="footer">
+            <p>&copy; 2025 - Serviço de Táxi Mangaratiba</p>
+        </div>
+    </div>
+
+</body>
+</html>
